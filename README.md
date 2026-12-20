@@ -1,5 +1,7 @@
 *This project has been created as part of the 42 curriculum by oel-hadr, yslami*
 
+**▶ Try it in your browser:** [oussamaelhadraoui.dev](https://oussamaelhadraoui.dev/#lab-web) boots a small Linux machine in the page and runs this server in it.
+
 ## 📖 Description
 **Webserv** is a high-performance HTTP web server written in **C++98**. Inspired by the architecture of **Nginx**, this project explores the low-level mechanics of the World Wide Web. By building a server from scratch using sockets, we've implemented a system capable of serving static content, handling file uploads, and executing dynamic scripts via CGI.
 
